@@ -1,6 +1,8 @@
 wfcli
 =====
 
+> **Project retired — December 2026.** This utility was built for WebFaction and is no longer maintained. The maintainer has moved to Opalstack. Existing releases remain available for historical use, but no fixes, security updates or compatibility updates are planned. For new deployments, use your hosting provider's supported tools and documentation.
+
 A way to automate app/website/domain hosted in
  [WebFaction](https://www.webfaction.com/?aid=4937)
  from Python or from the command line.
