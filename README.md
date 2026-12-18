@@ -1,6 +1,10 @@
 wfcli
 =====
 
+> **Project retired — December 2026.** This utility was built for WebFaction and is no longer maintained. Following WebFaction's acquisition by GoDaddy, plans to sunset its original hosting services were announced in 2019. Existing releases remain available for historical use, but no fixes, security updates or compatibility updates are planned.
+>
+> I moved to [Opalstack](https://my.opalstack.com/signup/?via=dkgh) (referral link), which I recommend as a like-for-like replacement for WebFaction, with an [open API](https://docs.opalstack.com/user-guide/api/), [MCP support](https://docs.opalstack.com/user-guide/mcp/) and great customer support.
+
 A way to automate app/website/domain hosted in
  [WebFaction](https://www.webfaction.com/?aid=4937)
  from Python or from the command line.
